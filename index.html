@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>光链 LuxLink - 官方下载</title>
+<meta name="description" content="光链 LuxLink 代理客户端官方下载：Windows / Android / iOS">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+         background: linear-gradient(160deg, #0a0e26, #1e1b5c); color: #eef2ff;
+         min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+         padding: 64px 20px 40px; }
+  .logo { width: 120px; height: 120px; border-radius: 28px; }
+  h1 { font-size: 40px; margin: 28px 0 8px; letter-spacing: 2px; }
+  .sub { color: #a5b4fc; font-size: 17px; margin-bottom: 44px; text-align: center; line-height: 1.7; }
+  .cards { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; max-width: 880px; }
+  .card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14);
+          border-radius: 18px; padding: 28px 26px; width: 260px; text-align: center; }
+  .card h2 { font-size: 21px; margin-bottom: 8px; }
+  .card p { color: #c7d2fe; font-size: 14px; line-height: 1.7; min-height: 48px; }
+  .btn { display: inline-block; margin-top: 16px; padding: 12px 30px; border-radius: 999px;
+         background: linear-gradient(90deg, #22d3ee, #a78bfa); color: #0a0e26;
+         font-weight: 700; text-decoration: none; font-size: 16px; }
+  .btn.disabled { background: rgba(255,255,255,.15); color: #a5b4fc; pointer-events: none; }
+  .ver { color: #818cf8; font-size: 13px; margin-top: 10px; }
+  footer { margin-top: 56px; color: #818cf8; font-size: 14px; text-align: center; line-height: 2; }
+  footer a { color: #a5b4fc; }
+</style>
+</head>
+<body>
+  <img class="logo" src="icon.png" alt="LuxLink">
+  <h1>光链 LuxLink</h1>
+  <p class="sub">粘贴节点链接就能用，内置默认分流规则<br>Windows / Android 现已发布，iOS 即将上架 App Store</p>
+  <div class="cards">
+    <div class="card">
+      <h2>Windows</h2>
+      <p>支持粘贴 vmess / ss / trojan 等节点链接导入，内置默认规则，导入订阅即可使用。</p>
+      <a class="btn" href="https://github.com/google696/luxlink/releases/download/v1.0.2/LuxLink_1.0.2_x64-setup.exe">下载安装包</a>
+      <div class="ver">v1.0.2 · Windows 10/11 64 位</div>
+    </div>
+    <div class="card">
+      <h2>Android</h2>
+      <p>粘贴或扫码导入节点，默认绕过大陆流量。安装时请允许「安装未知应用」。</p>
+      <a class="btn" href="https://github.com/google696/luxlink-android/releases/download/v1.0.0/LuxLink_1.0.0_arm64-v8a.apk">下载 APK</a>
+      <div class="ver">v1.0.0 · arm64</div>
+    </div>
+    <div class="card">
+      <h2>iOS</h2>
+      <p>正在准备上架 App Store，上架后在此更新下载入口。</p>
+      <a class="btn disabled" href="#">即将上架</a>
+      <div class="ver">敬请期待</div>
+    </div>
+  </div>
+  <footer>
+    客服微信：liuxn-mac<br>
+    源码开源（GPL-3.0）：<a href="https://github.com/google696/luxlink">Windows</a> ·
+    <a href="https://github.com/google696/luxlink-android">Android</a> ·
+    <a href="https://github.com/google696/luxlink-ios">iOS</a><br>
+    © 2026 LuxLink
+  </footer>
+</body>
+</html>
