@@ -44,6 +44,12 @@
   .price .amount small { font-size: 14px; color: #a5b4fc; font-weight: 400; }
   .price .tag { color: #818cf8; font-size: 12px; margin-top: 6px; }
   .price.hot { border-color: rgba(34,211,238,.55); background: rgba(34,211,238,.08); }
+  .price { cursor: pointer; transition: all .18s ease; }
+  .price:hover { border-color: rgba(34,211,238,.7); transform: translateY(-3px); }
+  .price.selected { border-color: #22d3ee; background: rgba(34,211,238,.16);
+                    box-shadow: 0 0 0 2px rgba(34,211,238,.45), 0 10px 28px rgba(34,211,238,.18);
+                    transform: translateY(-3px); }
+  .price.selected .amount { color: #67e8f9; }
   footer { margin-top: 56px; color: #818cf8; font-size: 14px; text-align: center; line-height: 2; }
   footer a { color: #a5b4fc; }
 </style>
@@ -99,5 +105,13 @@
     <a href="https://github.com/google696/luxlink-ios">iOS</a><br>
     <a href="privacy.html">隐私政策</a><br>© 2026 LuxLink
   </footer>
+<script>
+  document.querySelectorAll('.price').forEach(function (card) {
+    card.addEventListener('click', function () {
+      document.querySelectorAll('.price.selected').forEach(function (c) { c.classList.remove('selected'); });
+      card.classList.add('selected');
+    });
+  });
+</script>
 </body>
 </html>
